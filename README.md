@@ -67,7 +67,7 @@ Code is just the means; the goal is **to build something worthwhile together**.
     <img src="https://img.shields.io/badge/LinkedIn-Lucas_Regalado-blue?logo=linkedin&style=for-the-badge" />
   </a>
   <a href="https://github.com/lucasregalado">
-    <img src="https://img.shields.io/badge/GitHub-LRegalado1996-black?logo=github&style=for-the-badge" />
+    <img src="https://img.shields.io/badge/GitHub-lucasregalado-black?logo=github&style=for-the-badge" />
   </a>
 </p>
 
